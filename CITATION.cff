@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "Please cite the paper you use. Paper A is given as the preferred citation; Paper B is listed under references."
+title: "RobotOS 1.0 Research Release"
+abstract: "RobotOS 1.0 is an independent research project by Optimal Technology Solutions Co., Ltd. that investigates software architectures and programming models for robot control on microcontrollers. It is not affiliated with ROS or Open Robotics. This release contains two research papers, their supplementary materials and a reading guide on RobotOS 1.0, an architecture and programming model for robot software on microcontrollers that runs on the Zephyr real-time operating system. Paper A presents the architecture, its action-integrity contract and the experimental evaluation. Paper B presents a method for developing and verifying robot applications at task level."
+type: dataset
+license: CC-BY-4.0
+url: "https://github.com/optech-viktornguyen/RobotOS_1.0_Research_Release"
+keywords:
+  - robot software architecture
+  - programming model
+  - microcontroller
+  - real-time operating system
+  - Zephyr
+  - physical action integrity
+  - durable execution
+  - task-level robot programming
+  - assume-guarantee contract
+  - observability
+  - hardware-in-the-loop
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Tiến Thắng"
+    email: "viktornguyen@optech.work"
+    affiliation: "Optimal Technology Solutions Co., Ltd."
+    orcid: "https://orcid.org/0009-0005-6865-9113"
+preferred-citation:
+  type: report
+  title: "RobotOS 1.0: Architecture and Programming Model for Robot Software on Microcontrollers"
+  authors:
+    - family-names: "Nguyễn"
+      given-names: "Tiến Thắng"
+      affiliation: "Optimal Technology Solutions Co., Ltd."
+      orcid: "https://orcid.org/0009-0005-6865-9113"
+  # No final period in the name: GitHub adds one when it builds the citation.
+  institution:
+    name: "Optimal Technology Solutions Co., Ltd"
+  month: 12
+  year: 2026
+  doi: "10.5281/zenodo.25787694"
+  pages: 138
+  languages:
+    - eng
+  license: CC-BY-4.0
+  url: "https://github.com/optech-viktornguyen/RobotOS_1.0_Research_Release"
+references:
+  - type: report
+    title: "Task-Level Robot Programming: A Method for Developing and Verifying Applications Based on an Execution Contract"
+    authors:
+      - family-names: "Nguyễn"
+        given-names: "Tiến Thắng"
+        affiliation: "Optimal Technology Solutions Co., Ltd."
+        orcid: "https://orcid.org/0009-0005-6865-9113"
+    # No final period in the name: GitHub adds one when it builds the citation.
+    institution:
+      name: "Optimal Technology Solutions Co., Ltd"
+    month: 12
+    year: 2026
+    doi: "10.5281/zenodo.25786907"
+    pages: 111
+    languages:
+      - eng
+    license: CC-BY-4.0
+    url: "https://github.com/optech-viktornguyen/RobotOS_1.0_Research_Release"
