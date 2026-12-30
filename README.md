@@ -364,6 +364,8 @@ For a project with a single application and no plan to extend it, or with tasks 
 
 Dates are planned milestones. "Stable" describes the completeness of the release and is not an industrial safety certification.
 
+A release is named Beta or Stable only when it meets its release conditions, which will be published with the Alpha. If the Beta conditions are not met by the planned date, the physical robot data collected so far will still be published on that date.
+
 ## From RobotOS 1.0 to RobotOS NEXT
 
 RobotOS NEXT is the full future architecture of RobotOS. It extends the platform from one microcontroller to a robot system with a Linux computer, AI services and several devices.
